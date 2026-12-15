@@ -1,0 +1,2 @@
+Explain this data quality profile to a non-technical person in under 120 words.
+Use only the numbers given; do not calculate new ones. Reply only with JSON: {"report":"..."}

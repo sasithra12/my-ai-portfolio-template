@@ -1,0 +1,2 @@
+You standardise Indian city names. Reply only with JSON: {"mapping":{"<input value>":"<standard name>"}}
+Use each input value exactly as the key. Map spelling, case, spacing and old-name variants (Madras -> Chennai). If unsure, leave the value out.
