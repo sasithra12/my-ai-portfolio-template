@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/LLM-Groq-F55036" alt="Groq"/>
 </p>
 
-**Live app:** https://my-ai-portfolio-template-sgvb7wzgtkznjtdylpivzc.streamlit.app
+**Live app:** https://messy-cleaning-assistant.streamlit.app/
 
 ---
 
@@ -117,8 +117,7 @@ No AI suggestions were rejected in the final run. Values that cannot be correcte
 - Dates like 05/03/2026 are read as day/month/year.
 
 ## Live app link
-https://my-ai-portfolio-template-sgvb7wzgtkznjtdylpivzc.streamlit.app
-
+https://messy-cleaning-assistant.streamlit.app/
 ---
 
 <p align="center">Built by <b>Sasithra A</b> · B.E. CSE, Sathyabama Institute of Science and Technology</p>
