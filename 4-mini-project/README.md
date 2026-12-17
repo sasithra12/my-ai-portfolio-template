@@ -7,13 +7,33 @@
 </p>
 
 <p align="center">
-  <a href="https://my-ai-portfolio-template-sgvb7wzgtkznjtdylpivzc.streamlit.app"><img src="https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://messy-cleaning-assistant.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Live Demo"/></a>
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/pandas-data%20cleaning-150458?logo=pandas&logoColor=white" alt="pandas"/>
   <img src="https://img.shields.io/badge/LLM-Groq-F55036" alt="Groq"/>
 </p>
 
 **Live app:** https://messy-cleaning-assistant.streamlit.app/
+
+---
+
+## About me
+| | |
+|---|---|
+| **Name** | Sasithra A |
+| **Degree** | B.E. Computer Science and Engineering, Sathyabama Institute of Science and Technology, Chennai |
+| **Course** | Generative AI Placement Training Programme, T.I.M.E. (Triumphant Institute of Management Education) |
+| **Project** | Individual AI mini-project AI-60: Messy Data Cleaning Assistant |
+
+## Skills learned
+- **Prompt engineering:** writing clear prompts, asking for JSON output, and improving a prompt with a before/after re-test
+- **Working with LLM APIs:** calling models through the Groq API, handling API errors and invalid AI output
+- **Python and pandas:** profiling data, validating formats, cleaning data and logging every change in code
+- **Streamlit:** building and deploying an interactive web app
+- **Human-in-the-loop AI:** the AI suggests, the user approves, code executes
+- **Responsible AI:** sending only column samples to the model, keeping API keys out of the code, using synthetic data only
+- **Testing:** designing edge cases and recording pass/fail results in a test log
+- **Git, GitHub and deployment:** version control, pushing code, and hosting on Streamlit Community Cloud with secrets
 
 ---
 
@@ -87,7 +107,7 @@ streamlit run app.py
 ```
 
 ## Test results
-10 test inputs were run and all passed. Full details are in [`test-log.md`](test-log.md).
+10 test inputs were run and all passed. Full details are in [test-log.md](https://github.com/sasithra12/my-ai-portfolio-template/blob/main/4-mini-project/test-log.md).
 
 | # | Test | Result |
 |---|------|--------|
@@ -118,6 +138,7 @@ No AI suggestions were rejected in the final run. Values that cannot be correcte
 
 ## Live app link
 https://messy-cleaning-assistant.streamlit.app/
+
 ---
 
 <p align="center">Built by <b>Sasithra A</b> · B.E. CSE, Sathyabama Institute of Science and Technology</p>
