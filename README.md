@@ -2,6 +2,8 @@
 
 **Name:** Sasithra A
 
+**Reg No:** 44111005
+
 **Course:** T.I.M.E. Generative AI Module
 
 **Batch / Year:** B.E. CSE, 2024-2028 batch (3rd year)
