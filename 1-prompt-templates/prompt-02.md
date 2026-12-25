@@ -32,6 +32,19 @@ End the email with a polite thank-you.
 Use simple and formal English.
 ```
 
+## Scores (1 to 5)
+
+| Tool | Version | Relevance | Format | Tone | Accuracy |
+|---|---|---:|---:|---:|---:|
+| ChatGPT | before | 3 | 3 | 3 | 3 |
+| ChatGPT | after | 5 | 5 | 5 | 5 |
+| Gemini | before | 3 | 3 | 3 | 3 |
+| Gemini | after | 5 | 5 | 5 | 4 |
+| Claude | before | 3 | 3 | 4 | 3 |
+| Claude | after | 5 | 5 | 5 | 5 |
+| Copilot | before | 3 | 4 | 3 | 3 |
+| Copilot | after | 5 | 5 | 5 | 5 |
+
 ## Failure observed
 
 The weak prompt does not explain the purpose of the email.
