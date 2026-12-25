@@ -37,8 +37,8 @@ Added a role, student context, simple language, and clear instructions.
 Result after change
 
 ## Result after change
-Improved / No change / Worse
-Improved.
+
+**Improved.**
 
 ## Honest conclusion
 The improved prompt gives a clear, simple, and well-organized answer. It helps students understand the importance of time management and use the information in their assignments.
