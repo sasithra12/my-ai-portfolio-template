@@ -1,4 +1,4 @@
-# AI-60 Messy Data Cleaning Assistant
+# Messy Data Cleaning Assistant
 
 **Project Summary**
 
